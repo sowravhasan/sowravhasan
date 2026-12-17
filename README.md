@@ -27,7 +27,7 @@ I'm a passionate **Web Developer & AI Solutions Specialist** with **5+ years of 
 **20+ Projects Completed** • **15+ Happy Clients** • **5+ Countries Served**
 
 [![Portfolio](https://img.shields.io/badge/🌐_View_Portfolio-Visit_Now-brightgreen?style=for-the-badge)](https://sowravhasan.pages.dev/)
-[![Download CV](https://img.shields.io/badge/📄_Download_CV-Get_My_Resume-blue?style=for-the-badge)](https://drive.google.com/file/d/1R6nB4kLhJ8Q2r5T9vW3xY7zA0bC1dE2f/view?usp=sharing)
+[![Download CV](https://img.shields.io/badge/📄_Download_CV-Get_My_Resume-blue?style=for-the-badge)](https://sowravhasan.pages.dev/cv)
 
 </div>
 
@@ -37,8 +37,8 @@ I'm a passionate **Web Developer & AI Solutions Specialist** with **5+ years of 
 
 - 🖼️ **[Pixira](https://pixira.pages.dev/)** — Free, private, browser-based image converter, compressor, upscaler, and background remover. No uploads, no sign-up.
 - 🌐 **[Portfolio](https://sowravhasan.pages.dev/)** — My personal portfolio: web development, AI solutions, and selected projects.
-- 🎓 **[BD CGPA Calculator](https://github.com/sowravhasan/bdcgpacalculator)** — Calculate CGPA and semester GPA for Bangladesh universities.
-- 💡 **[BD Electricity Bill Calculator](https://github.com/sowravhasan/bdbillcalculator)** — Calculate DESCO, DPDC, NESCO, WZPDCL, and BPDB electricity bills.
+- 🎓 **[BD CGPA Calculator](https://bdcgpacalculator.netlify.app)** — Calculate CGPA and semester GPA for Bangladesh universities.
+- 💡 **[BD Electricity Bill Calculator](https://bdbillcalculator.netlify.app)** — Calculate DESCO, DPDC, NESCO, WZPDCL, and BPDB electricity bills.
 - ⚖️ **[BMI Calculator](https://github.com/sowravhasan/bmi-calculator)** — Free online Body Mass Index calculator.
 
 ---
